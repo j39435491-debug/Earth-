@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenPulse Foundation</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Noto Sans KR', sans-serif;
+    }html, body {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  transition: all 0.5s ease;
+}
+
+h1, h2 {
+  margin-bottom: 1rem;
+}
+
+p {
+  max-width: 700px;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+/* 색상 팔레트 */
+:root {
+  --green: #6dbb63;
+  --dark: #1c1c1c;
+  --light: #f8f9f5;
+  --accent: #8cd47e;
+}
+
+/* 섹션 스타일 */
+#home {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1506765515384-028b60a970df?auto=format&fit=crop&w=150
